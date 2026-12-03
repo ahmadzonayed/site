@@ -186,6 +186,57 @@ details.item .body{padding:6px 14px 2px;border-top:1px solid var(--border);displ
 .toast.err{background:var(--err)}
 .toast.ok::before{content:"✓";color:#3DDC97;font-weight:700}
 @keyframes tin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* Inbox */
+.sidebar .off.new{background:var(--accent);color:var(--on-accent)}
+.sidebar button.active .off.new{background:var(--accent);color:var(--on-accent)}
+.inbox-bar{padding:14px}
+.inbox-tools{display:flex;gap:8px;flex-wrap:wrap}
+.inbox-tools input[type=search],.inbox-tools select{background:var(--bg);border:1.5px solid var(--border);border-radius:9px;padding:9px 11px;font-size:.9rem;min-height:40px}
+.inbox-tools input[type=search]{flex:1 1 220px;min-width:0}
+.inbox-tools select{flex:0 1 200px;min-width:0}
+.inbox-tools input:focus,.inbox-tools select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(245,184,65,.22)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1.5px solid var(--border);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:.8rem;font-weight:600;cursor:pointer;min-height:32px}
+.chip span{opacity:.65;margin-left:6px}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+:root[data-theme="dark"] .chip.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+details.lead{background:var(--surface);box-shadow:var(--shadow)}
+details.lead.is-new{border-left:3px solid var(--accent)}
+details.lead > summary{gap:12px;padding:12px 14px;align-items:center}
+.lead-av{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--accent);display:grid;place-items:center;font-family:var(--font-head);font-weight:600;font-size:.85rem;flex-shrink:0}
+.lead-main{flex:1;min-width:0}
+.lead-main .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.lead-main strong{font-size:.95rem}
+.lead.is-new .lead-main strong::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-left:6px;vertical-align:middle}
+.lead-main p{margin:2px 0 0;color:var(--muted);font-size:.84rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lead-side{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-size:.75rem;color:var(--muted);flex-shrink:0}
+.pill{font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+.pill.s-New{background:rgba(245,184,65,.22);color:var(--accent-text)}
+.pill.s-Contacted{background:rgba(37,99,235,.14);color:#1D4ED8}
+.pill.s-Won{background:rgba(30,158,98,.15);color:#157A4B}
+:root[data-theme="dark"] .pill.s-Contacted{color:#93B4FF}
+:root[data-theme="dark"] .pill.s-Won{color:#5FD69C}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pill.s-Contacted{color:#93B4FF}:root:not([data-theme="light"]) .pill.s-Won{color:#5FD69C}}
+details.lead .body{display:block;padding:16px}
+.lead-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:14px}
+.lead-info small{display:block;color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;font-weight:600;margin-bottom:2px}
+.lead-info a{color:inherit;font-weight:600;word-break:break-all}
+.lead-msg{background:var(--bg);border-radius:10px;padding:12px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.92rem;margin-bottom:14px;line-height:1.6}
+.lead-actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.btn-wa{background:#25D366;border-color:#25D366;color:#fff}
+.btn-wa:hover{background:#1EBE5A;border-color:#1EBE5A}
+.lead-manage{display:grid;grid-template-columns:1fr;gap:0 14px;border-top:1px solid var(--border);padding-top:14px}
+@media (min-width:600px){.lead-manage{grid-template-columns:180px 1fr}}
+.empty{text-align:center;padding:44px 20px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:6px}
+.empty strong{color:var(--text);font-family:var(--font-head)}
+.empty .empty-ic{width:40px;height:40px;color:var(--accent-text);margin-bottom:6px}
+.inbox-settings > summary{cursor:pointer;list-style:none;font-family:var(--font-head);font-size:.95rem}
+.inbox-settings > summary::-webkit-details-marker{display:none}
+.inbox-settings[open] > summary{margin-bottom:16px}
+.script-det{margin-top:12px}
+.script-det summary{cursor:pointer;font-weight:600;font-size:.85rem;color:var(--accent-text)}
+.script-box{width:100%;height:240px;margin-top:8px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.74rem;line-height:1.5;background:var(--bg);border:1.5px solid var(--border);border-radius:9px;padding:10px;resize:vertical;color:var(--text)}
+.note a{color:var(--accent-text);font-weight:600}
 .note{background:var(--surface-2);border-left:3px solid var(--accent);border-radius:8px;padding:12px 14px;font-size:.85rem;color:var(--muted);margin-bottom:14px}
 .note strong{color:var(--text)}
 .note ol{margin:6px 0 0;padding-left:18px}
@@ -250,7 +301,7 @@ details.item .body{padding:6px 14px 2px;border-top:1px solid var(--border);displ
    SITE TEMPLATE ASSETS (copied from the website at build time)
    ====================================================================== */
 const SITE_CSS = "/* ===================== DESIGN TOKENS ===================== */\n:root{\n  --navy:#0B1B3A; --navy-2:#13294F; --navy-3:#1C3766;\n  --accent:#F5B841; --accent-hover:#FFC85C; --on-accent:#0B1B3A;\n  --accent-text:#8F5E0C;            /* gold tuned for text on light bg (AA) */\n  --bg:#F6F8FC; --surface:#FFFFFF; --surface-2:#EDF1F8;\n  --text:#0F1A2E; --muted:#4A5873; --border:#DCE3EE;\n  --shadow:0 1px 2px rgba(11,27,58,.06),0 8px 24px rgba(11,27,58,.08);\n  --shadow-lg:0 2px 4px rgba(11,27,58,.08),0 20px 48px rgba(11,27,58,.16);\n  --radius:16px; --radius-sm:10px;\n  --font-head:\"Poppins\",system-ui,sans-serif;\n  --font-body:\"Inter\",system-ui,-apple-system,\"Segoe UI\",sans-serif;\n  --container:1160px;\n  color-scheme:light;\n}\n@media (prefers-color-scheme:dark){\n  :root:not([data-theme=\"light\"]){\n    --bg:#071024; --surface:#0E1C38; --surface-2:#132647;\n    --text:#E9EFF9; --muted:#A9B5CB; --border:#22365E;\n    --accent-text:#F5B841;\n    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3);\n    --shadow-lg:0 2px 4px rgba(0,0,0,.35),0 20px 48px rgba(0,0,0,.45);\n    color-scheme:dark;\n  }\n}\n:root[data-theme=\"dark\"]{\n  --bg:#071024; --surface:#0E1C38; --surface-2:#132647;\n  --text:#E9EFF9; --muted:#A9B5CB; --border:#22365E;\n  --accent-text:#F5B841;\n  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3);\n  --shadow-lg:0 2px 4px rgba(0,0,0,.35),0 20px 48px rgba(0,0,0,.45);\n  color-scheme:dark;\n}\n\n/* ===================== BASE ===================== */\n*,*::before,*::after{box-sizing:border-box}\nhtml{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}\nbody{margin:0;font-family:var(--font-body);font-size:16px;line-height:1.65;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background-color .3s,color .3s}\nh1,h2,h3,h4{font-family:var(--font-head);line-height:1.2;margin:0 0 .5em;letter-spacing:-.01em}\np{margin:0 0 1em}\na{color:inherit}\nimg{max-width:100%;display:block}\nul{padding:0;margin:0;list-style:none}\n:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}\n.container{width:100%;max-width:var(--container);margin:0 auto;padding:0 16px}\n@media (min-width:768px){.container{padding:0 28px}}\n.skip-link{position:absolute;left:-999px;top:8px;z-index:1000;background:var(--accent);color:var(--on-accent);padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}\n.skip-link:focus{left:8px}\n.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}\n\nsection{padding:72px 0}\n@media (min-width:900px){section{padding:104px 0}}\n.section-alt{background:var(--surface-2)}\n.section-head{max-width:680px;margin:0 auto 48px;text-align:center}\n.eyebrow{display:inline-block;font-family:var(--font-head);font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text);margin-bottom:12px}\n.section-head h2{font-size:clamp(1.75rem,4.5vw,2.6rem)}\n.section-head p{color:var(--muted);font-size:1.05rem}\n\n/* Buttons */\n.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--font-head);font-weight:600;font-size:.98rem;padding:14px 26px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background-color .2s,box-shadow .2s,color .2s,border-color .2s;min-height:48px}\n.btn-primary{background:var(--accent);color:var(--on-accent);box-shadow:0 6px 20px rgba(245,184,65,.35)}\n.btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 10px 28px rgba(245,184,65,.45)}\n.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}\n.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08);transform:translateY(-2px)}\n.btn-outline{background:transparent;color:var(--text);border-color:var(--border)}\n.btn-outline:hover{border-color:var(--accent);transform:translateY(-2px)}\n.btn-block{width:100%}\n\n/* ===================== NAV ===================== */\n.nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:background-color .3s,box-shadow .3s,backdrop-filter .3s}\n.nav.scrolled{background:rgba(11,27,58,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 4px 20px rgba(0,0,0,.18)}\n.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}\n.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--font-head);font-weight:700;font-size:1.1rem}\n.logo-mark{width:38px;height:38px;border-radius:10px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-size:.95rem}\n.nav-links{display:none;align-items:center;gap:4px}\n.nav-links a{color:rgba(255,255,255,.85);text-decoration:none;font-weight:500;font-size:.94rem;padding:8px 12px;border-radius:8px;transition:color .2s,background-color .2s}\n.nav-links a:hover,.nav-links a.active{color:#fff;background:rgba(255,255,255,.08)}\n.nav-actions{display:flex;align-items:center;gap:8px}\n.icon-btn{width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;transition:background-color .2s}\n.icon-btn:hover{background:rgba(255,255,255,.1)}\n.icon-btn svg{width:20px;height:20px}\n.theme-toggle .moon{display:none}\n:root[data-theme=\"dark\"] .theme-toggle .sun{display:none}\n:root[data-theme=\"dark\"] .theme-toggle .moon{display:block}\n.nav-cta{display:none}\n.menu-toggle{display:grid}\n@media (min-width:1040px){\n  .nav-links{display:flex}\n  .nav-cta{display:inline-flex;padding:10px 20px;min-height:44px;font-size:.9rem}\n  .menu-toggle{display:none}\n}\n.mobile-menu{position:fixed;inset:68px 0 0 0;background:var(--navy);padding:24px 16px 40px;display:flex;flex-direction:column;gap:4px;transform:translateX(100%);visibility:hidden;transition:transform .3s ease,visibility .3s;overflow-y:auto;z-index:99}\n.mobile-menu.open{transform:none;visibility:visible}\n.mobile-menu a:not(.btn){color:#fff;text-decoration:none;font-family:var(--font-head);font-weight:500;font-size:1.15rem;padding:14px 8px;border-bottom:1px solid rgba(255,255,255,.08)}\n.mobile-menu .btn{margin-top:20px}\n\n/* ===================== HERO ===================== */\n.hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,rgba(245,184,65,.18),transparent 60%),radial-gradient(900px 500px at -10% 110%,rgba(56,120,220,.25),transparent 60%),linear-gradient(160deg,#0B1B3A 0%,#0E2348 60%,#0B1B3A 100%);color:#fff;padding:128px 0 80px;overflow:hidden}\n.hero::after{content:\"\";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);pointer-events:none}\n.hero-grid{position:relative;z-index:1;display:grid;gap:48px;align-items:center}\n@media (min-width:960px){.hero{padding:160px 0 112px}.hero-grid{grid-template-columns:1.15fr .85fr}}\n.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:.85rem;font-weight:500;margin-bottom:22px}\n.dot{width:8px;height:8px;border-radius:50%;background:#3DDC97;box-shadow:0 0 0 4px rgba(61,220,151,.2)}\n.hero h1{font-size:clamp(2.4rem,7vw,4rem);font-weight:700;margin-bottom:12px}\n.hero h1 .hl{color:var(--accent)}\n.hero-title{font-family:var(--font-head);font-size:clamp(1.05rem,2.6vw,1.3rem);font-weight:500;color:rgba(255,255,255,.88);margin-bottom:18px}\n.hero-lead{font-size:clamp(1.02rem,2.2vw,1.15rem);color:rgba(255,255,255,.78);max-width:560px;margin-bottom:32px}\n.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}\n.hero-ctas .btn{flex:1 1 200px}\n@media (min-width:560px){.hero-ctas .btn{flex:0 0 auto}}\n.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:520px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}\n.hero-stats strong{display:block;font-family:var(--font-head);font-size:clamp(1.4rem,4vw,1.9rem);color:#fff}\n.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.7);line-height:1.4;display:block}\n.hero-visual{position:relative;max-width:420px;width:100%;margin:0 auto}\n.portrait{aspect-ratio:4/5;border-radius:28px;background:linear-gradient(150deg,var(--navy-3),var(--navy-2));border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 60px rgba(0,0,0,.35);display:grid;place-items:center;overflow:hidden;position:relative}\n.portrait img{width:100%;height:100%;object-fit:cover}\n.portrait-initials{font-family:var(--font-head);font-weight:700;font-size:7rem;color:rgba(245,184,65,.9);letter-spacing:-.04em}\n.float-card{position:absolute;background:rgba(255,255,255,.96);color:#0F1A2E;border-radius:14px;padding:12px 16px;box-shadow:0 14px 34px rgba(0,0,0,.25);display:flex;align-items:center;gap:10px;font-size:.85rem;font-weight:600;animation:float 6s ease-in-out infinite}\n.float-card small{display:block;font-weight:500;color:#4A5873;font-size:.75rem}\n.float-card .fc-icon{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#0B1B3A;color:var(--accent);flex-shrink:0}\n.float-card .fc-icon svg{width:18px;height:18px}\n.fc-1{left:-12px;top:14%}\n.fc-2{right:-12px;bottom:12%;animation-delay:-3s}\n@media (min-width:960px){.fc-1{left:-40px}.fc-2{right:-32px}}\n@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}\n\n/* ===================== ABOUT ===================== */\n.about-grid{display:grid;gap:48px;align-items:center}\n@media (min-width:960px){.about-grid{grid-template-columns:.9fr 1.1fr;gap:72px}}\n.about-photo{aspect-ratio:1/1;border-radius:24px;background:linear-gradient(150deg,var(--navy),var(--navy-3));display:grid;place-items:center;box-shadow:var(--shadow-lg);position:relative;overflow:hidden;max-width:460px;width:100%;margin:0 auto}\n.about-photo img{width:100%;height:100%;object-fit:cover}\n.about-photo .portrait-initials{font-size:6rem}\n.about-photo .exp{position:absolute;bottom:18px;left:18px;right:18px;background:rgba(255,255,255,.95);color:#0F1A2E;border-radius:14px;padding:14px 18px;font-size:.9rem;font-weight:500}\n.about-photo .exp strong{font-family:var(--font-head);color:#0B1B3A}\n.about-text h2{font-size:clamp(1.75rem,4.5vw,2.5rem)}\n.about-text p{color:var(--muted)}\n.pillars{display:grid;gap:14px;margin:28px 0 32px}\n@media (min-width:600px){.pillars{grid-template-columns:1fr 1fr}}\n.pillar{display:flex;gap:14px;padding:18px;border-radius:var(--radius-sm);background:var(--surface);border:1px solid var(--border)}\n.pillar-num{font-family:var(--font-head);font-weight:700;color:var(--accent-text);font-size:1.1rem;flex-shrink:0}\n.pillar h3{font-size:1rem;margin-bottom:4px}\n.pillar p{font-size:.9rem;margin:0}\n\n/* ===================== CARDS (shared) ===================== */\n.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);transition:transform .3s ease,box-shadow .3s ease,border-color .3s}\n.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(245,184,65,.55)}\n.grid-3{display:grid;gap:20px}\n@media (min-width:640px){.grid-3{grid-template-columns:repeat(2,1fr)}}\n@media (min-width:1000px){.grid-3{grid-template-columns:repeat(3,1fr);gap:24px}}\n\n/* Services */\n.service-icon{width:54px;height:54px;border-radius:14px;background:var(--navy);color:var(--accent);display:grid;place-items:center;margin-bottom:20px}\n.service-icon svg{width:26px;height:26px}\n.card h3{font-size:1.18rem}\n.card p{color:var(--muted);font-size:.96rem}\n.check-list li{position:relative;padding-left:26px;margin-bottom:8px;font-size:.93rem;color:var(--muted)}\n.check-list li::before{content:\"\";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:rgba(245,184,65,.2);box-shadow:inset 0 0 0 4px var(--accent)}\n.service-cta{grid-column:1/-1;display:flex;flex-direction:column;gap:16px;align-items:flex-start;justify-content:center;background:linear-gradient(150deg,var(--navy),var(--navy-3));color:#fff;border-color:transparent}\n.service-cta p{color:rgba(255,255,255,.8)}\n@media (min-width:1000px){.service-cta{grid-column:auto}}\n\n/* Ventures */\n.venture{display:flex;flex-direction:column}\n.venture-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}\n.venture-logo{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-family:var(--font-head);font-weight:700;color:#fff;font-size:1.05rem}\n.tag{font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}\n.tag-founder{background:rgba(245,184,65,.18);color:var(--accent-text)}\n.tag-partner{background:var(--surface-2);color:var(--muted);border:1px solid var(--border)}\n.venture p{flex:1}\n.link-arrow{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--accent-text);text-decoration:none;font-family:var(--font-head);font-size:.94rem;margin-top:8px}\n.link-arrow svg{width:16px;height:16px;transition:transform .2s}\n.link-arrow:hover svg{transform:translateX(4px)}\n\n/* Clients */\n.logo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}\n@media (min-width:800px){.logo-grid{grid-template-columns:repeat(4,1fr);gap:20px}}\n.logo-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:130px;padding:20px 14px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--border);text-align:center;transition:transform .3s,box-shadow .3s,filter .3s;filter:grayscale(1);opacity:.85}\n.logo-tile:hover{transform:translateY(-4px);box-shadow:var(--shadow);filter:none;opacity:1}\n.logo-tile .mono{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-family:var(--font-head);font-weight:700;color:#fff}\n.logo-tile span{font-family:var(--font-head);font-weight:600;font-size:1rem;line-height:1.25}\n.clients-note{text-align:center;color:var(--muted);margin-top:32px;font-size:.95rem}\n\n/* Case studies */\n.cases{display:grid;gap:20px}\n@media (min-width:860px){.cases{grid-template-columns:repeat(2,1fr);gap:24px}}\n.case-industry{display:inline-block;font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--accent-text);margin-bottom:8px}\n.case-steps{display:grid;gap:14px;margin:18px 0 22px}\n.case-step{display:grid;grid-template-columns:92px 1fr;gap:12px;font-size:.93rem}\n.case-step b{font-family:var(--font-head);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text);padding-top:2px}\n.case-step span{color:var(--muted)}\n.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding-top:18px;border-top:1px dashed var(--border)}\n.metric{text-align:center;background:var(--surface-2);border-radius:var(--radius-sm);padding:12px 6px}\n.metric strong{display:block;font-family:var(--font-head);font-size:1.3rem;color:var(--text)}\n.metric span{font-size:.75rem;color:var(--muted)}\n\n/* Pricing */\n.pricing{display:grid;gap:24px;align-items:stretch}\n@media (min-width:900px){.pricing{grid-template-columns:repeat(3,1fr)}}\n.price-card{display:flex;flex-direction:column;position:relative}\n.price-card h3{font-size:1.3rem;margin-bottom:6px}\n.price-card .desc{font-size:.93rem;min-height:3em}\n.price{display:flex;align-items:baseline;gap:4px;margin:12px 0 22px;font-family:var(--font-head)}\n.price strong{font-size:2.6rem;font-weight:700;color:var(--text)}\n.price span{color:var(--muted);font-size:.95rem}\n.price-card .check-list{flex:1;margin-bottom:26px}\n.price-card.popular{background:linear-gradient(165deg,var(--navy) 0%,var(--navy-3) 100%);color:#fff;border:2px solid var(--accent);box-shadow:0 24px 60px rgba(11,27,58,.35)}\n.price-card.popular .desc,.price-card.popular .check-list li,.price-card.popular .price span{color:rgba(255,255,255,.82)}\n.price-card.popular .price strong{color:#fff}\n@media (min-width:900px){.price-card.popular{transform:scale(1.04)}.price-card.popular:hover{transform:scale(1.04) translateY(-6px)}}\n.popular-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--on-accent);font-family:var(--font-head);font-weight:600;font-size:.78rem;padding:6px 16px;border-radius:999px;white-space:nowrap;letter-spacing:.04em}\n.pricing-note{text-align:center;color:var(--muted);font-size:.9rem;margin-top:32px}\n\n/* Consultation */\n.consult{display:grid;gap:28px}\n@media (min-width:960px){.consult{grid-template-columns:.9fr 1.1fr;gap:40px;align-items:stretch}}\n.rate-card{background:linear-gradient(160deg,var(--navy),var(--navy-3));color:#fff;border-radius:24px;padding:36px 28px;box-shadow:var(--shadow-lg);display:flex;flex-direction:column}\n.rate-card .eyebrow{color:var(--accent)}\n.rate{font-family:var(--font-head);font-size:3.2rem;font-weight:700;line-height:1;margin:6px 0 4px}\n.rate small{font-size:1.1rem;font-weight:500;color:rgba(255,255,255,.75)}\n.rate-card p{color:rgba(255,255,255,.8)}\n.rate-card .check-list li{color:rgba(255,255,255,.88)}\n.rate-card .check-list{margin:18px 0 28px;flex:1}\n.steps{display:grid;gap:16px;counter-reset:step}\n.step{display:flex;gap:18px;align-items:flex-start;padding:22px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);transition:border-color .3s,transform .3s}\n.step:hover{border-color:var(--accent);transform:translateX(4px)}\n.step::before{counter-increment:step;content:counter(step);flex-shrink:0;width:42px;height:42px;border-radius:12px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-family:var(--font-head);font-weight:700}\n.step h3{font-size:1.05rem;margin-bottom:4px}\n.step p{color:var(--muted);font-size:.93rem;margin:0}\n\n/* Testimonials */\n.quote-mark{font-family:Georgia,serif;font-size:3.6rem;line-height:.6;color:var(--accent);display:block;height:30px}\n.stars{color:var(--accent);letter-spacing:2px;margin-bottom:12px;font-size:1rem}\n.testimonial blockquote{margin:0 0 22px;font-size:1rem;color:var(--text);line-height:1.7}\n.person{display:flex;align-items:center;gap:12px}\n.avatar{width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--accent);display:grid;place-items:center;font-family:var(--font-head);font-weight:600;flex-shrink:0}\n.person strong{display:block;font-family:var(--font-head);font-size:.97rem}\n.person span{font-size:.85rem;color:var(--muted)}\n\n/* FAQ */\n.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}\n.faq details{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);transition:border-color .2s}\n.faq details[open]{border-color:var(--accent)}\n.faq summary{cursor:pointer;list-style:none;padding:20px 56px 20px 22px;font-family:var(--font-head);font-weight:600;font-size:1rem;position:relative}\n.faq summary::-webkit-details-marker{display:none}\n.faq summary::after{content:\"\";position:absolute;right:22px;top:50%;width:12px;height:12px;border-right:2px solid var(--accent-text);border-bottom:2px solid var(--accent-text);transform:translateY(-70%) rotate(45deg);transition:transform .25s}\n.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}\n.faq .answer{padding:0 22px 20px;color:var(--muted)}\n.faq .answer p{margin:0}\n\n/* Contact */\n.contact-grid{display:grid;gap:28px}\n@media (min-width:960px){.contact-grid{grid-template-columns:1.2fr .8fr;gap:40px}}\n.form-card{padding:28px}\n@media (min-width:600px){.form-card{padding:36px}}\n.form-row{display:grid;gap:16px}\n@media (min-width:600px){.form-row{grid-template-columns:1fr 1fr}}\n.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}\n.field label{font-weight:600;font-size:.9rem}\n.field label .req{color:#D9534F}\n.field input,.field select,.field textarea{font:inherit;font-size:1rem;color:var(--text);background:var(--bg);border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:13px 14px;transition:border-color .2s,box-shadow .2s;width:100%}\n.field textarea{min-height:130px;resize:vertical}\n.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(245,184,65,.22)}\n.form-status{margin-top:14px;font-weight:500;font-size:.95rem;min-height:1.5em}\n.form-status.ok{color:#1E9E62}\n.form-status.err{color:#D9534F}\n.form-hint{font-size:.83rem;color:var(--muted);margin-top:10px;text-align:center}\n.info-card{background:linear-gradient(160deg,var(--navy),var(--navy-3));color:#fff;border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow-lg);display:flex;flex-direction:column;gap:22px}\n.info-card h3{font-size:1.35rem;margin:0}\n.info-card > p{color:rgba(255,255,255,.78);margin:0}\n.info-item{display:flex;gap:14px;align-items:flex-start}\n.info-item .ii{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.08);color:var(--accent);display:grid;place-items:center;flex-shrink:0}\n.info-item .ii svg{width:20px;height:20px}\n.info-item small{display:block;color:rgba(255,255,255,.65);font-size:.8rem}\n.info-item a,.info-item span{color:#fff;text-decoration:none;font-weight:500;word-break:break-word}\n.info-item a:hover{color:var(--accent)}\n.socials{display:flex;gap:10px;flex-wrap:wrap}\n.socials a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.08);color:#fff;transition:background-color .2s,color .2s,transform .2s}\n.socials a:hover{background:var(--accent);color:var(--on-accent);transform:translateY(-3px)}\n.socials svg{width:20px;height:20px}\n\n/* CTA band */\n.cta-band{background:linear-gradient(120deg,var(--navy),var(--navy-3));color:#fff;border-radius:24px;padding:44px 28px;text-align:center;position:relative;overflow:hidden}\n.cta-band::before{content:\"\";position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(245,184,65,.25),transparent 70%);top:-200px;right:-120px}\n.cta-band h2{font-size:clamp(1.6rem,4vw,2.3rem);position:relative}\n.cta-band p{color:rgba(255,255,255,.8);max-width:560px;margin:0 auto 26px;position:relative}\n.cta-band .btn{position:relative}\n\n/* Footer */\nfooter{background:#061026;color:rgba(255,255,255,.75);padding:64px 0 28px}\n.footer-grid{display:grid;gap:36px;margin-bottom:40px}\n@media (min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}\nfooter h4{color:#fff;font-size:1rem;margin-bottom:16px}\nfooter .logo{margin-bottom:14px}\nfooter p{font-size:.93rem;max-width:340px}\n.footer-links li{margin-bottom:10px}\n.footer-links a{text-decoration:none;font-size:.93rem;transition:color .2s}\n.footer-links a:hover{color:var(--accent)}\n.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;font-size:.86rem}\n@media (min-width:768px){.footer-bottom{flex-direction:row;justify-content:space-between}}\n\n/* WhatsApp float */\n.wa-float{position:fixed;right:16px;bottom:16px;z-index:90;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(37,211,102,.45);transition:transform .25s}\n.wa-float:hover{transform:scale(1.08)}\n.wa-float svg{width:30px;height:30px}\n.wa-float::before{content:\"\";position:absolute;inset:0;border-radius:50%;background:#25D366;animation:pulse 2.4s ease-out infinite;z-index:-1}\n@keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.6);opacity:0}}\n@media (min-width:768px){.wa-float{right:24px;bottom:24px}}\n\n/* Reveal animation */\n.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}\n.reveal.visible{opacity:1;transform:none}\n.reveal-d1{transition-delay:.1s}.reveal-d2{transition-delay:.2s}.reveal-d3{transition-delay:.3s}\n\n@media (prefers-reduced-motion:reduce){\n  html{scroll-behavior:auto}\n  *,*::before,*::after{animation:none!important;transition:none!important}\n  .reveal{opacity:1;transform:none}\n}";
-const SITE_JS = "/* =====================================================================\n   CONFIG: edit these values once; they update every link on the page.\n   ===================================================================== */\nconst CONFIG = {\n  whatsapp: \"8801XXXXXXXXX\",          // PLACEHOLDER: country code + number, digits only (e.g. 8801712345678)\n  phoneDisplay: \"+880 1XXX-XXXXXX\",   // PLACEHOLDER: how the number is shown\n  email: \"hello@zonayedahmad.com\",    // PLACEHOLDER: your email\n  waGreeting: \"Hi Zonayed, I found your website and I'd like to discuss growing my business.\"\n};\n\n(function(){\n  const root = document.documentElement;\n\n  /* --- Apply CONFIG to links --- */\n  const waBase = \"https://wa.me/\" + CONFIG.whatsapp;\n  document.querySelectorAll(\"[data-wa]\").forEach(a => a.href = waBase + \"?text=\" + encodeURIComponent(CONFIG.waGreeting));\n  document.querySelectorAll('[data-config=\"phone\"]').forEach(a => { a.href = \"tel:+\" + CONFIG.whatsapp; a.textContent = CONFIG.phoneDisplay; });\n  document.querySelectorAll('[data-config=\"email\"]').forEach(a => { a.href = \"mailto:\" + CONFIG.email; a.textContent = CONFIG.email; });\n  document.getElementById(\"year\").textContent = new Date().getFullYear();\n\n  /* --- Theme (light / dark) --- */\n  const toggle = document.getElementById(\"themeToggle\");\n  const mq = window.matchMedia(\"(prefers-color-scheme: dark)\");\n  let saved = null;\n  try { saved = localStorage.getItem(\"za-theme\"); } catch(e){}\n  const current = () => root.getAttribute(\"data-theme\") || (mq.matches ? \"dark\" : \"light\");\n  const apply = t => {\n    root.setAttribute(\"data-theme\", t);\n    toggle.setAttribute(\"aria-label\", t === \"dark\" ? \"Switch to light mode\" : \"Switch to dark mode\");\n  };\n  apply(saved || current());\n  toggle.addEventListener(\"click\", () => {\n    const next = current() === \"dark\" ? \"light\" : \"dark\";\n    apply(next);\n    try { localStorage.setItem(\"za-theme\", next); } catch(e){}\n  });\n\n  /* --- Sticky nav style on scroll --- */\n  const nav = document.getElementById(\"nav\");\n  const onScroll = () => nav.classList.toggle(\"scrolled\", window.scrollY > 20);\n  onScroll();\n  window.addEventListener(\"scroll\", onScroll, { passive: true });\n\n  /* --- Mobile menu --- */\n  const menuBtn = document.getElementById(\"menuToggle\");\n  const menu = document.getElementById(\"mobileMenu\");\n  const setMenu = open => {\n    menu.classList.toggle(\"open\", open);\n    menuBtn.setAttribute(\"aria-expanded\", open);\n    menuBtn.setAttribute(\"aria-label\", open ? \"Close menu\" : \"Open menu\");\n    document.body.style.overflow = open ? \"hidden\" : \"\";\n    if (open) nav.classList.add(\"scrolled\"); else onScroll();\n  };\n  menuBtn.addEventListener(\"click\", () => setMenu(!menu.classList.contains(\"open\")));\n  menu.querySelectorAll(\"a\").forEach(a => a.addEventListener(\"click\", () => setMenu(false)));\n  document.addEventListener(\"keydown\", e => { if (e.key === \"Escape\" && menu.classList.contains(\"open\")) { setMenu(false); menuBtn.focus(); } });\n\n  /* --- Reveal on scroll --- */\n  const reveals = document.querySelectorAll(\".reveal\");\n  if (\"IntersectionObserver\" in window) {\n    const io = new IntersectionObserver(entries => {\n      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add(\"visible\"); io.unobserve(en.target); } });\n    }, { threshold: 0.12, rootMargin: \"0px 0px -40px 0px\" });\n    reveals.forEach(el => io.observe(el));\n  } else {\n    reveals.forEach(el => el.classList.add(\"visible\"));\n  }\n\n  /* --- Active nav link highlight --- */\n  const links = document.querySelectorAll(\".nav-links a\");\n  const sections = [...links].map(l => document.querySelector(l.getAttribute(\"href\"))).filter(Boolean);\n  if (\"IntersectionObserver\" in window) {\n    const so = new IntersectionObserver(entries => {\n      entries.forEach(en => {\n        if (en.isIntersecting) links.forEach(l => l.classList.toggle(\"active\", l.getAttribute(\"href\") === \"#\" + en.target.id));\n      });\n    }, { rootMargin: \"-45% 0px -50% 0px\" });\n    sections.forEach(s => so.observe(s));\n  }\n\n  /* --- \"Get This Package\" buttons pre-select the service --- */\n  const serviceSelect = document.getElementById(\"service\");\n  document.querySelectorAll(\"[data-package]\").forEach(btn => {\n    btn.addEventListener(\"click\", () => { serviceSelect.value = btn.dataset.package; });\n  });\n\n  /* =====================================================================\n     CONTACT FORM HANDLER\n     - If the form action has a real Formspree ID → sends via Formspree.\n     - If it still contains YOUR_FORM_ID → opens WhatsApp with the message.\n     ===================================================================== */\n  const form = document.getElementById(\"contactForm\");\n  const status = document.getElementById(\"formStatus\");\n  form.addEventListener(\"submit\", async e => {\n    e.preventDefault();\n    status.className = \"form-status\";\n    if (!form.checkValidity()) {\n      const firstInvalid = form.querySelector(\":invalid\");\n      status.textContent = \"Please fill in all required fields correctly.\";\n      status.classList.add(\"err\");\n      firstInvalid && firstInvalid.focus();\n      return;\n    }\n    const data = new FormData(form);\n    const usingFormspree = !form.action.includes(\"YOUR_FORM_ID\");\n\n    if (!usingFormspree) {\n      const text = `Hi Zonayed!%0A%0AName: ${encodeURIComponent(data.get(\"name\"))}%0APhone: ${encodeURIComponent(data.get(\"phone\"))}%0AEmail: ${encodeURIComponent(data.get(\"email\"))}%0AService: ${encodeURIComponent(data.get(\"service\"))}%0A%0A${encodeURIComponent(data.get(\"message\"))}`;\n      window.open(`${waBase}?text=${text}`, \"_blank\", \"noopener\");\n      status.textContent = \"Opening WhatsApp so you can send your message…\";\n      status.classList.add(\"ok\");\n      return;\n    }\n\n    const btn = form.querySelector('button[type=\"submit\"]');\n    btn.disabled = true;\n    status.textContent = \"Sending…\";\n    try {\n      const res = await fetch(form.action, { method: \"POST\", body: data, headers: { Accept: \"application/json\" } });\n      if (!res.ok) throw new Error();\n      form.reset();\n      status.textContent = \"Thank you! Your message has been sent. I'll get back to you within 24 hours.\";\n      status.classList.add(\"ok\");\n    } catch (err) {\n      status.textContent = \"Something went wrong. Please try again or message me on WhatsApp.\";\n      status.classList.add(\"err\");\n    } finally {\n      btn.disabled = false;\n    }\n  });\n})();";
+const SITE_JS = "/* =====================================================================\n   CONFIG: edit these values once; they update every link on the page.\n   ===================================================================== */\nconst CONFIG = {\n  whatsapp: \"8801XXXXXXXXX\",          // PLACEHOLDER: country code + number, digits only (e.g. 8801712345678)\n  phoneDisplay: \"+880 1XXX-XXXXXX\",   // PLACEHOLDER: how the number is shown\n  email: \"hello@zonayedahmad.com\",    // PLACEHOLDER: your email\n  waGreeting: \"Hi Zonayed, I found your website and I'd like to discuss growing my business.\",\n  sheetUrl: \"\",                       // Google Sheet inbox URL (set from the admin panel)\n  messages: {}                        // custom form messages (set from the admin panel)\n};\n\n(function(){\n  const root = document.documentElement;\n\n  /* --- Apply CONFIG to links --- */\n  const waBase = \"https://wa.me/\" + CONFIG.whatsapp;\n  document.querySelectorAll(\"[data-wa]\").forEach(a => a.href = waBase + \"?text=\" + encodeURIComponent(CONFIG.waGreeting));\n  document.querySelectorAll('[data-config=\"phone\"]').forEach(a => { a.href = \"tel:+\" + CONFIG.whatsapp; a.textContent = CONFIG.phoneDisplay; });\n  document.querySelectorAll('[data-config=\"email\"]').forEach(a => { a.href = \"mailto:\" + CONFIG.email; a.textContent = CONFIG.email; });\n  document.getElementById(\"year\").textContent = new Date().getFullYear();\n\n  /* --- Theme (light / dark) --- */\n  const toggle = document.getElementById(\"themeToggle\");\n  const mq = window.matchMedia(\"(prefers-color-scheme: dark)\");\n  let saved = null;\n  try { saved = localStorage.getItem(\"za-theme\"); } catch(e){}\n  const current = () => root.getAttribute(\"data-theme\") || (mq.matches ? \"dark\" : \"light\");\n  const apply = t => {\n    root.setAttribute(\"data-theme\", t);\n    toggle.setAttribute(\"aria-label\", t === \"dark\" ? \"Switch to light mode\" : \"Switch to dark mode\");\n  };\n  apply(saved || current());\n  toggle.addEventListener(\"click\", () => {\n    const next = current() === \"dark\" ? \"light\" : \"dark\";\n    apply(next);\n    try { localStorage.setItem(\"za-theme\", next); } catch(e){}\n  });\n\n  /* --- Sticky nav style on scroll --- */\n  const nav = document.getElementById(\"nav\");\n  const onScroll = () => nav.classList.toggle(\"scrolled\", window.scrollY > 20);\n  onScroll();\n  window.addEventListener(\"scroll\", onScroll, { passive: true });\n\n  /* --- Mobile menu --- */\n  const menuBtn = document.getElementById(\"menuToggle\");\n  const menu = document.getElementById(\"mobileMenu\");\n  const setMenu = open => {\n    menu.classList.toggle(\"open\", open);\n    menuBtn.setAttribute(\"aria-expanded\", open);\n    menuBtn.setAttribute(\"aria-label\", open ? \"Close menu\" : \"Open menu\");\n    document.body.style.overflow = open ? \"hidden\" : \"\";\n    if (open) nav.classList.add(\"scrolled\"); else onScroll();\n  };\n  menuBtn.addEventListener(\"click\", () => setMenu(!menu.classList.contains(\"open\")));\n  menu.querySelectorAll(\"a\").forEach(a => a.addEventListener(\"click\", () => setMenu(false)));\n  document.addEventListener(\"keydown\", e => { if (e.key === \"Escape\" && menu.classList.contains(\"open\")) { setMenu(false); menuBtn.focus(); } });\n\n  /* --- Reveal on scroll --- */\n  const reveals = document.querySelectorAll(\".reveal\");\n  if (\"IntersectionObserver\" in window) {\n    const io = new IntersectionObserver(entries => {\n      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add(\"visible\"); io.unobserve(en.target); } });\n    }, { threshold: 0.12, rootMargin: \"0px 0px -40px 0px\" });\n    reveals.forEach(el => io.observe(el));\n  } else {\n    reveals.forEach(el => el.classList.add(\"visible\"));\n  }\n\n  /* --- Active nav link highlight --- */\n  const links = document.querySelectorAll(\".nav-links a\");\n  const sections = [...links].map(l => document.querySelector(l.getAttribute(\"href\"))).filter(Boolean);\n  if (\"IntersectionObserver\" in window) {\n    const so = new IntersectionObserver(entries => {\n      entries.forEach(en => {\n        if (en.isIntersecting) links.forEach(l => l.classList.toggle(\"active\", l.getAttribute(\"href\") === \"#\" + en.target.id));\n      });\n    }, { rootMargin: \"-45% 0px -50% 0px\" });\n    sections.forEach(s => so.observe(s));\n  }\n\n  /* --- \"Get This Package\" buttons pre-select the service --- */\n  const serviceSelect = document.getElementById(\"service\");\n  document.querySelectorAll(\"[data-package]\").forEach(btn => {\n    btn.addEventListener(\"click\", () => { serviceSelect.value = btn.dataset.package; });\n  });\n\n  /* =====================================================================\n     CONTACT FORM HANDLER\n     - CONFIG.sheetUrl set → saves the message to your Google Sheet inbox\n       (managed from the admin panel's Messages tab).\n     - Real Formspree ID in the form action → also sends via Formspree.\n     - Neither → opens WhatsApp with the message pre-filled.\n     ===================================================================== */\n  const form = document.getElementById(\"contactForm\");\n  const status = document.getElementById(\"formStatus\");\n  const MSG = Object.assign({\n    success: \"Thank you! Your message has been sent. I'll get back to you within 24 hours.\",\n    error: \"Something went wrong. Please try again or message me on WhatsApp.\",\n    wa: \"Opening WhatsApp so you can send your message…\",\n    invalid: \"Please fill in all required fields correctly.\",\n    contact: \"Please add your phone number or email so I can reply.\",\n    sending: \"Sending…\"\n  }, CONFIG.messages || {});\n  const val = (fd, k) => String(fd.get(k) || \"\").trim();\n  const say = (text, cls) => { status.className = \"form-status\" + (cls ? \" \" + cls : \"\"); status.textContent = text; };\n  form.addEventListener(\"submit\", async e => {\n    e.preventDefault();\n    if (!form.checkValidity()) {\n      const firstInvalid = form.querySelector(\":invalid\");\n      say(MSG.invalid, \"err\");\n      firstInvalid && firstInvalid.focus();\n      return;\n    }\n    const data = new FormData(form);\n    if (!val(data, \"phone\") && !val(data, \"email\")) {\n      say(MSG.contact, \"err\");\n      (form.querySelector(\"#phone\") || form.querySelector(\"#email\")).focus();\n      return;\n    }\n    const usingFormspree = !form.action.includes(\"YOUR_FORM_ID\");\n    const usingSheet = !!CONFIG.sheetUrl;\n\n    if (!usingFormspree && !usingSheet) {\n      const lines = [[\"Name\", \"name\"], [\"Phone\", \"phone\"], [\"Email\", \"email\"], [\"Service\", \"service\"]]\n        .filter(([, k]) => val(data, k)).map(([l, k]) => `${l}: ${val(data, k)}`);\n      const text = `Hi!\\n\\n${lines.join(\"\\n\")}\\n\\n${val(data, \"message\")}`;\n      window.open(`${waBase}?text=${encodeURIComponent(text)}`, \"_blank\", \"noopener\");\n      say(MSG.wa, \"ok\");\n      return;\n    }\n\n    const btn = form.querySelector('button[type=\"submit\"]');\n    btn.disabled = true;\n    say(MSG.sending);\n    const tasks = [];\n    if (usingSheet) {\n      const payload = Object.fromEntries(data);\n      payload.action = \"submit\";\n      payload.page = location.href;\n      tasks.push(fetch(CONFIG.sheetUrl, { method: \"POST\", headers: { \"Content-Type\": \"text/plain;charset=utf-8\" }, body: JSON.stringify(payload) })\n        .then(r => r.json()).then(j => !!j.ok));\n    }\n    if (usingFormspree) {\n      tasks.push(fetch(form.action, { method: \"POST\", body: data, headers: { Accept: \"application/json\" } }).then(r => r.ok));\n    }\n    const results = await Promise.allSettled(tasks);\n    btn.disabled = false;\n    if (results.some(r => r.status === \"fulfilled\" && r.value)) {\n      form.reset();\n      say(MSG.success, \"ok\");\n    } else {\n      say(MSG.error + \" \", \"err\");\n      const a = document.createElement(\"a\");\n      a.href = waBase; a.target = \"_blank\"; a.rel = \"noopener\"; a.textContent = \"Open WhatsApp\";\n      a.style.color = \"inherit\";\n      status.append(a);\n    }\n  });\n})();";
 
 /* ======================================================================
    DEFAULT CONTENT: the starting content of the website
@@ -393,7 +444,19 @@ const DEFAULT_DATA = {
     eyebrow: "Contact & Booking", title: "Let's grow your business together",
     sub: "Tell me about your goals. I reply to every message within 24 hours.",
     whatsapp: "8801XXXXXXXXX", phoneDisplay: "+880 1XXX-XXXXXX", email: "hello@zonayedahmad.com",
-    location: "Dania, Dhaka, Bangladesh", formspreeId: "",
+    location: "Dania, Dhaka, Bangladesh", formspreeId: "", sheetUrl: "",
+    form: {
+      nameLabel: "Full name", namePh: "Your name",
+      showPhone: true, phoneRequired: true, phoneLabel: "Phone / WhatsApp", phonePh: "+880 1XXX-XXXXXX",
+      showEmail: true, emailRequired: true, emailLabel: "Email", emailPh: "you@company.com",
+      showService: true, serviceLabel: "Service you're interested in", servicePh: "Select a service",
+      serviceMode: "auto", serviceOptions: [],
+      messageLabel: "Message", messagePh: "Tell me about your business, goals and current challenges...", messageRequired: true,
+      button: "Send Message", privacy: "Your information is kept private and never shared.",
+      success: "Thank you! Your message has been sent. I'll get back to you within 24 hours.",
+      error: "Something went wrong. Please try again or message me on WhatsApp.",
+      waOpening: "Opening WhatsApp so you can send your message…"
+    },
     waGreeting: "Hi Zonayed, I found your website and I'd like to discuss growing my business.",
     infoTitle: "Prefer a direct chat?", infoText: "Reach out on any channel. WhatsApp gets the fastest response.",
     ctaTitle: "Ready to turn your business into a brand?",
@@ -459,15 +522,37 @@ function generateSite(d){
   const sameAs = Object.values(d.social).filter(u => u && !u.includes("YOUR_PROFILE"));
   const ld = { "@context":"https://schema.org", "@type":"Person", name: site.name, url: site.url, jobTitle: h.title, address:{ "@type":"PostalAddress", addressLocality: c.location }, sameAs };
   const ogImg = /^https?:/.test(d.seo.ogImage) ? d.seo.ogImage : site.url.replace(/\/?$/,"/") + String(d.seo.ogImage||"").replace(/^\//,"");
-  const serviceOptions = [...new Set([
+  const fm = c.form || {};
+  const autoOptions = [...new Set([
     ...d.services.items.map(s => s.title),
     ...(show("packages") ? d.packages.items.map(p => p.name + " Package") : []),
     ...(show("consultation") ? ["1-on-1 Consultation"] : []),
     "Other"
   ])];
+  const serviceOptions = fm.serviceMode === "custom" && (fm.serviceOptions || []).length ? fm.serviceOptions : autoOptions;
   const json = o => JSON.stringify(o).replace(/</g,"\\u003c");
   const formAction = c.formspreeId ? `https://formspree.io/f/${encodeURIComponent(c.formspreeId.trim())}` : "https://formspree.io/f/YOUR_FORM_ID";
-  const config = { whatsapp: waNum, phoneDisplay: c.phoneDisplay, email: c.email, waGreeting: c.waGreeting };
+  const config = { whatsapp: waNum, phoneDisplay: c.phoneDisplay, email: c.email, waGreeting: c.waGreeting, sheetUrl: c.sheetUrl || "", messages: { success: fm.success, error: fm.error, wa: fm.waOpening } };
+  const REQ = ' <span class="req" aria-hidden="true">*</span>';
+  const R = b => b ? " required" : "";
+  const fld = (id, label, req, input) => `<div class="field"><label for="${id}">${esc(label)}${req ? REQ : ""}</label>${input}</div>`;
+  const showPhone = fm.showPhone !== false, showEmail = fm.showEmail !== false || !showPhone;
+  const emailReq = !!fm.emailRequired || !showPhone;
+  const nameF = fld("name", fm.nameLabel, true, `<input id="name" name="name" type="text" autocomplete="name" required placeholder="${esc(fm.namePh)}">`);
+  const phoneF = showPhone ? fld("phone", fm.phoneLabel, fm.phoneRequired, `<input id="phone" name="phone" type="tel" autocomplete="tel"${R(fm.phoneRequired)} placeholder="${esc(fm.phonePh)}">`) : "";
+  const emailF = showEmail ? fld("email", fm.emailLabel, emailReq, `<input id="email" name="email" type="email" autocomplete="email"${R(emailReq)} placeholder="${esc(fm.emailPh)}">`) : "";
+  const serviceF = fm.showService !== false ? fld("service", fm.serviceLabel, true, `<select id="service" name="service" required><option value="">${esc(fm.servicePh)}</option>${serviceOptions.map(o => `<option>${esc(o)}</option>`).join("")}</select>`) : "";
+  const msgF = fld("message", fm.messageLabel, fm.messageRequired, `<textarea id="message" name="message"${R(fm.messageRequired)} placeholder="${esc(fm.messagePh)}"></textarea>`);
+  const formHtml = `<form id="contactForm" action="${esc(formAction)}" method="POST" novalidate>
+          ${showPhone ? `<div class="form-row">${nameF}${phoneF}</div>` : nameF}
+          ${emailF}
+          ${serviceF}
+          ${msgF}
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+          <button type="submit" class="btn btn-primary btn-block">${esc(fm.button || "Send Message")} <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          ${fm.privacy ? `<p class="form-hint">${esc(fm.privacy)}</p>` : ""}
+        </form>`;
   const siteJs = SITE_JS.replace(/const CONFIG = \{[\s\S]*?\};(?=\n)/, () => "const CONFIG = " + json(config) + ";");
 
   /* ---------- sections ---------- */
@@ -615,20 +700,8 @@ ${sec("contact")}
     ${head(c, "contact")}
     <div class="contact-grid">
       <div class="card form-card reveal">
-        <!-- Form sends via Formspree when a Formspree ID is set in the admin panel; otherwise it opens WhatsApp. -->
-        <form id="contactForm" action="${esc(formAction)}" method="POST" novalidate>
-          <div class="form-row">
-            <div class="field"><label for="name">Full name <span class="req" aria-hidden="true">*</span></label><input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name"></div>
-            <div class="field"><label for="phone">Phone / WhatsApp <span class="req" aria-hidden="true">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+880 1XXX-XXXXXX"></div>
-          </div>
-          <div class="field"><label for="email">Email <span class="req" aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com"></div>
-          <div class="field"><label for="service">Service you're interested in <span class="req" aria-hidden="true">*</span></label><select id="service" name="service" required><option value="">Select a service</option>${serviceOptions.map(o => `<option>${esc(o)}</option>`).join("")}</select></div>
-          <div class="field"><label for="message">Message <span class="req" aria-hidden="true">*</span></label><textarea id="message" name="message" required placeholder="Tell me about your business, goals and current challenges..."></textarea></div>
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
-          <button type="submit" class="btn btn-primary btn-block">Send Message <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-          <p class="form-hint">Your information is kept private and never shared.</p>
-        </form>
+        <!-- Form saves to the Google Sheet inbox and/or Formspree when set in the admin panel; otherwise it opens WhatsApp. -->
+        ${formHtml}
       </div>
       <aside class="info-card reveal reveal-d1" aria-label="Contact details">
         <h3>${esc(c.infoTitle)}</h3>
@@ -755,13 +828,16 @@ const ICON = {
   trend:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>', card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>',
   clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', quote:'<path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/>',
   help:'<circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/>', mail:SERVICE_ICONS.mail,
-  footer:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 15h18"/>', upload:'<path d="M12 19V5M5 12l7-7 7 7"/>',
+  footer:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 15h18"/>',
+  inbox:'<path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5.1L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.5-6.9A2 2 0 0 0 16.8 4H7.2a2 2 0 0 0-1.7 1.1z"/>',
+  refresh:'<path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L23 10M1 14l4.6 4.4A9 9 0 0 0 20.5 15"/>', upload:'<path d="M12 19V5M5 12l7-7 7 7"/>',
   settings:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>'
 };
 
 const SECTIONS = [
   { group:"Overview" },
   { id:"dashboard", label:"Dashboard", icon:"dash", custom:renderDashboard, title:"Dashboard", desc:"Your website at a glance and what's left before launch." },
+  { id:"inbox", label:"Messages", icon:"inbox", custom:renderInbox, count:() => newCount(), title:"Messages", desc:"Enquiries from your website's contact form. Reply, track and follow up." },
   { group:"Content" },
   { id:"hero", label:"Hero", icon:"hero", root:"hero", anchor:"home", title:"Hero section", desc:"The first thing visitors see. Keep it short and punchy.", fields:[
     { key:"greeting", label:"Greeting", half:true }, { key:"name", label:"Highlighted name", half:true },
@@ -867,7 +943,25 @@ const SECTIONS = [
     { key:"email", label:"Email", type:"email", half:true }, { key:"location", label:"Location", half:true },
     { key:"waGreeting", label:"WhatsApp pre-filled message", type:"textarea", rows:2 },
     { type:"heading", label:"Contact form" },
-    { key:"formspreeId", label:"Formspree form ID", placeholder:"e.g. xyzabcde", hint:"From formspree.io, the part after /f/ in your form URL. Leave empty and the form opens WhatsApp instead." },
+    { type:"inboxlink" },
+    { key:"form", label:"Form fields & messages", type:"object", fields:[
+      { key:"nameLabel", label:"Name label", half:true }, { key:"namePh", label:"Name placeholder", half:true },
+      { key:"showPhone", label:"Show phone / WhatsApp field", type:"checkbox", half:true }, { key:"phoneRequired", label:"Phone is required", type:"checkbox", half:true },
+      { key:"phoneLabel", label:"Phone label", half:true }, { key:"phonePh", label:"Phone placeholder", half:true },
+      { key:"showEmail", label:"Show email field", type:"checkbox", half:true }, { key:"emailRequired", label:"Email is required", type:"checkbox", half:true },
+      { key:"emailLabel", label:"Email label", half:true }, { key:"emailPh", label:"Email placeholder", half:true },
+      { key:"showService", label:"Show service dropdown", type:"checkbox" },
+      { key:"serviceLabel", label:"Dropdown label", half:true }, { key:"servicePh", label:"Dropdown first option", half:true },
+      { key:"serviceMode", label:"Dropdown options", type:"select", options:[{ value:"auto", label:"Automatic: my services, packages & consultation" }, { value:"custom", label:"Custom list (below)" }] },
+      { key:"serviceOptions", label:"Custom options", type:"lines", rows:5, hint:"One per line. Used when “Custom list” is selected." },
+      { key:"messageLabel", label:"Message label", half:true }, { key:"messageRequired", label:"Message is required", type:"checkbox", half:true },
+      { key:"messagePh", label:"Message placeholder", type:"textarea", rows:2 },
+      { key:"button", label:"Button text", half:true }, { key:"privacy", label:"Note under the button", half:true },
+      { key:"success", label:"Message after sending", type:"textarea", rows:2 },
+      { key:"error", label:"Message if sending fails", type:"textarea", rows:2 },
+      { key:"waOpening", label:"Message when opening WhatsApp", hint:"Shown when no inbox or Formspree is connected." }
+    ]},
+    { key:"formspreeId", label:"Formspree form ID (optional)", placeholder:"e.g. xyzabcde", hint:"Not needed if you use the Messages inbox. From formspree.io, the part after /f/ in your form URL." },
     { key:"infoTitle", label:"Contact card heading", half:true }, { key:"infoText", label:"Contact card text", half:true },
     { type:"heading", label:"Bottom call-to-action banner" },
     { key:"ctaTitle", label:"Banner heading", hint:"Leave empty to hide the banner." }, { key:"ctaText", label:"Banner text", type:"textarea", rows:2 }, { key:"ctaButton", label:"Banner button" },
@@ -902,21 +996,24 @@ const LS = {
   set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch(e){ return false; } },
   del(k){ try { localStorage.removeItem(k); } catch(e){} }
 };
-const KEYS = { draft:"za-admin-draft", published:"za-admin-published", pass:"za-admin-pass", gh:"za-admin-github", theme:"za-admin-theme", pv:"za-admin-pv", meta:"za-admin-meta" };
+const KEYS = { draft:"za-admin-draft", published:"za-admin-published", pass:"za-admin-pass", gh:"za-admin-github", theme:"za-admin-theme", pv:"za-admin-pv", meta:"za-admin-meta", inbox:"za-admin-inbox" };
 let data = null;
 let current = "dashboard";
 let uid = 0;
 const openItems = new Set();
 const clone = o => JSON.parse(JSON.stringify(o));
 
+function deepMerge(base, over){
+  if (over === undefined) return base;
+  if (Array.isArray(over) || over === null || typeof over !== "object") return over;
+  const out = (base && typeof base === "object" && !Array.isArray(base)) ? base : {};
+  for (const k of Object.keys(over)) out[k] = deepMerge(out[k], over[k]);
+  return out;
+}
 function withDefaults(d){
   const out = clone(DEFAULT_DATA);
   if (!d || typeof d !== "object") return out;
-  for (const k of Object.keys(d)){
-    if (out[k] && typeof out[k] === "object" && !Array.isArray(out[k]) && d[k] && typeof d[k] === "object") out[k] = Object.assign(out[k], d[k]);
-    else out[k] = d[k];
-  }
-  return out;
+  return deepMerge(out, d);
 }
 const snapshot = () => JSON.stringify(data);
 
@@ -959,8 +1056,14 @@ function changed(structural){
 
 function renderFields(parent, obj, fields, path){
   for (const f of fields){
-    if (f.type === "heading"){ parent.append(el("h4", "", esc(f.label))).style.cssText = "grid-column:1/-1;font-size:.9rem;margin:8px 0 12px;padding-top:12px;border-top:1px solid var(--border)"; continue; }
+    if (f.type === "heading"){ const h4 = el("h4", "", esc(f.label)); h4.style.cssText = "grid-column:1/-1;font-size:.9rem;margin:8px 0 12px;padding-top:12px;border-top:1px solid var(--border)"; parent.append(h4); continue; }
     if (f.type === "social"){ renderSocial(parent); continue; }
+    if (f.type === "inboxlink"){
+      const n = el("div", "note", inboxReady() ? `<strong>Messages inbox is connected.</strong> Every form submission is saved to your Google Sheet and appears under Messages.` : `<strong>Tip:</strong> connect the free Messages inbox to collect every enquiry in one place, with email alerts and one-tap WhatsApp replies.`);
+      n.style.gridColumn = "1/-1";
+      const b = el("button", "btn btn-sm", inboxReady() ? "Open Messages" : "Set up inbox"); b.type = "button"; b.style.marginTop = "8px"; b.style.display = "flex";
+      b.addEventListener("click", () => go("inbox")); n.append(b); parent.append(n); continue;
+    }
     if (f.type === "object"){
       if (!obj[f.key] || typeof obj[f.key] !== "object") obj[f.key] = {};
       const fs = el("fieldset", "group"); fs.append(el("legend", "", esc(f.label)));
@@ -990,8 +1093,8 @@ function renderFields(parent, obj, fields, path){
         input.value = f.type === "lines" ? (obj[f.key] || []).join(f.sep || "\n") : (obj[f.key] ?? "");
       } else if (f.type === "select"){
         input = el("select");
-        f.options.forEach(o => { const op = el("option"); op.value = o; op.textContent = o === "0" ? "No stars" : (/^\d$/.test(o) ? o + " stars" : o); input.append(op); });
-        input.value = String(obj[f.key] ?? f.options[0]);
+        f.options.forEach(o => { const op = el("option"); const isObj = typeof o === "object"; op.value = isObj ? o.value : o; op.textContent = isObj ? o.label : (o === "0" ? "No stars" : (/^\d$/.test(o) ? o + " stars" : o)); input.append(op); });
+        input.value = String(obj[f.key] ?? (typeof f.options[0] === "object" ? f.options[0].value : f.options[0]));
       } else {
         input = el("input"); input.type = f.type === "url" ? "url" : f.type === "email" ? "email" : "text";
         input.value = obj[f.key] ?? "";
@@ -1094,6 +1197,7 @@ function renderSidebar(){
     const b = el("button", s.id === current ? "active" : "", `${svg(s.icon)}<span>${esc(s.label)}</span>`);
     b.type = "button";
     if (s.root && data[s.root] && data[s.root].show === false) b.append(el("span", "off", "Hidden"));
+    if (s.count){ const n = s.count(); if (n) b.append(el("span", "off new", String(n))); }
     if (s.id === current) b.setAttribute("aria-current", "page");
     b.addEventListener("click", () => go(s.id));
     sb.append(b);
@@ -1133,7 +1237,7 @@ function checks(){
   add(!d.cases.show || !d.cases.items.some(k => /\[.*\]/.test(k.title)), "todo", "Replace sample case studies with real results", "Placeholder numbers mislead visitors. Edit them or hide the section.", "cases");
   add(!d.testimonials.show || !d.testimonials.items.some(t => /client name|company name/i.test(t.name + t.role)), "todo", "Add real client testimonials", "Or hide the section until you have them.", "testimonials");
   add(!d.ventures.show || d.ventures.items.every(v => v.url), "opt", "Add website links for your ventures", d.ventures.items.filter(v => !v.url).map(v => v.name).join(", ") || "", "ventures");
-  add(!!d.contact.formspreeId, "opt", "Connect the contact form to Formspree", "Optional. Without it, the form sends messages through WhatsApp.", "contact");
+  add(inboxReady() || !!d.contact.formspreeId, "opt", "Connect your Messages inbox", "Free with Google Sheets. Without it, the form sends visitors to WhatsApp.", "inbox");
   add(!!d.hero.photo, "opt", "Upload your photo", "Faces build trust; a real photo converts better than initials.", "hero");
   add(!!LS.get(KEYS.gh)?.token, "opt", "Set up one-click publishing", "Connect GitHub so the Publish button updates your live site.", "publish");
   return list;
@@ -1141,7 +1245,7 @@ function checks(){
 function renderDashboard(root){
   const d = data, pub = LS.get(KEYS.published), draft = LS.get(KEYS.draft);
   const stats = el("div", "stats");
-  [[d.services.items.length,"Services"],[d.packages.items.length,"Packages"],[d.cases.items.length,"Case studies"],[d.faq.items.length,"FAQs"]].forEach(([n,l]) => stats.append(el("div","stat",`<strong>${n}</strong><span>${l}</span>`)));
+  [[d.services.items.length,"Services"],[d.packages.items.length,"Packages"],[d.cases.items.length,"Case studies"],(inboxReady() ? [leads ? newCount() : "–","New messages"] : [d.faq.items.length,"FAQs"])].forEach(([n,l]) => stats.append(el("div","stat",`<strong>${n}</strong><span>${l}</span>`)));
   root.append(stats);
 
   const list = checks(); const done = list.filter(c => c.ok).length;
@@ -1159,11 +1263,12 @@ function renderDashboard(root){
   const qb = (icon, label, fn) => { const b = el("button", "btn", `${svg(icon)} ${label}`); b.type = "button"; b.addEventListener("click", fn); q.append(b); };
   qb("upload", "Publish changes", () => go("publish"));
   qb("hero", "Open live preview", () => openPreview());
+  if (inboxReady()) qb("inbox", `Messages${newCount() ? ` (${newCount()} new)` : ""}`, () => go("inbox"));
   q.append(el("a", "btn", `${svg("globe")} View live website`)); q.lastChild.href = d.site.url; q.lastChild.target = "_blank"; q.lastChild.rel = "noopener";
   q.append(el("a", "btn", `${svg("mail")} Form submissions (Formspree)`)); q.lastChild.href = "https://formspree.io/forms"; q.lastChild.target = "_blank"; q.lastChild.rel = "noopener";
   p2.append(q); root.append(p2);
 
-  root.append(el("div", "note", `<strong>Where do enquiries go?</strong> With Formspree connected, form submissions arrive in your email inbox and in your Formspree dashboard. Without it, visitors are sent to your WhatsApp with their message pre-typed.`));
+  root.append(el("div", "note", inboxReady() ? `<strong>Where do enquiries go?</strong> Into your Messages inbox (and your Google Sheet), with an email alert for each new one.` : `<strong>Where do enquiries go?</strong> Right now visitors are sent to your WhatsApp${d.contact.formspreeId ? " or your Formspree inbox" : ""}. Connect the Messages inbox to collect every enquiry here.`));
 }
 
 /* ======================================================================
@@ -1337,6 +1442,390 @@ function renderPublish(root){
 }
 
 /* ======================================================================
+   MESSAGES INBOX (Google Sheets + Apps Script, free)
+   ====================================================================== */
+const STATUSES = ["New", "Contacted", "Won", "Lost"];
+let leads = null, leadsLoading = false, leadsError = "", openLead = null;
+const leadFilter = { q:"", status:"All", service:"All" };
+const inboxCfg = () => LS.get(KEYS.inbox) || {};
+const inboxReady = () => !!(data.contact.sheetUrl && inboxCfg().key);
+const newCount = () => (leads || []).filter(l => l.status === "New").length;
+const DEFAULT_REPLY = "Hi {name}, thank you for contacting me about {service}. I'd love to learn more about your business. When is a good time for a quick call?";
+const DEFAULT_SUBJECT = "Re: your enquiry about {service}";
+const fillTpl = (t, l) => String(t || "").replace(/\{name\}/g, (l.name || "").split(" ")[0] || "there").replace(/\{fullname\}/g, l.name || "").replace(/\{service\}/g, l.service || "your business");
+const waDigits = p => { let d = String(p || "").replace(/\D/g, ""); if (d.startsWith("00")) d = d.slice(2); else if (d.startsWith("0")) d = "88" + d; else if (d.length === 10 && d.startsWith("1")) d = "880" + d; return d; };
+const validEmail = e => /^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']+$/.test(String(e || ""));
+function randomKey(){ const a = new Uint8Array(18); crypto.getRandomValues(a); return "za_" + [...a].map(b => b.toString(36).padStart(2, "0")).join("").slice(0, 28); }
+
+async function leadsApi(action, extra = {}, urlOverride){
+  const url = urlOverride || data.contact.sheetUrl, key = inboxCfg().key;
+  if (!url) throw new Error("The inbox isn't connected yet.");
+  let r;
+  try { r = await fetch(url, { method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" }, body: JSON.stringify({ action, key, ...extra }) }); }
+  catch(e){ throw new Error("Couldn't reach your Google Sheet. Check your internet connection and the Web app URL."); }
+  if (!r.ok) throw new Error(`Google returned an error (${r.status}). Check the Web app URL.`);
+  let j; try { j = await r.json(); } catch(e){ throw new Error("Unexpected response. Make sure the deployment's access is set to “Anyone”."); }
+  if (!j.ok) throw new Error(j.error === "unauthorized" ? "The admin key doesn't match your script. Copy the script again and deploy a new version." : (j.error || "Request failed."));
+  return j;
+}
+
+async function loadLeads(silent){
+  if (!inboxReady() || leadsLoading) return;
+  leadsLoading = true; leadsError = "";
+  if (current === "inbox") renderInboxBody();
+  try { const j = await leadsApi("list"); leads = Array.isArray(j.leads) ? j.leads : []; }
+  catch(e){ leadsError = e.message; if (!silent) toast(e.message, "err", 6000); }
+  finally {
+    leadsLoading = false; renderSidebar();
+    if (current === "inbox") renderInboxBody();
+    if (current === "dashboard") renderSection(true);
+  }
+}
+
+function appsScript(key, email){
+  const q = s => "'" + String(s).replace(/\\/g, "\\\\").replace(/'/g, "\\'") + "'";
+  return [
+"/**",
+" * Website message inbox for " + (data.site.url || "your website"),
+" * Saves contact-form messages to this Google Sheet and powers the admin panel's Messages tab.",
+" * Setup: Deploy > New deployment > Web app > Execute as: Me, Who has access: Anyone.",
+" */",
+"const ADMIN_KEY = " + q(key) + ";   // must match the admin panel. Keep it secret.",
+"const NOTIFY_EMAIL = " + q(email || "") + ";   // email alerts for new messages ('' = off)",
+"const SHEET_NAME = 'Leads';",
+"const HEADERS = ['id', 'timestamp', 'name', 'phone', 'email', 'service', 'message', 'status', 'notes', 'page', 'updated'];",
+"",
+"function doGet() { return json_({ ok: true, app: 'site-inbox' }); }",
+"",
+"function doPost(e) {",
+"  var body;",
+"  try { body = JSON.parse(e.postData.contents); } catch (err) { return json_({ ok: false, error: 'bad request' }); }",
+"  if (body.action === 'submit') return json_(submit_(body));",
+"  if (!body.key || body.key !== ADMIN_KEY) return json_({ ok: false, error: 'unauthorized' });",
+"  var lock = LockService.getScriptLock(); lock.waitLock(15000);",
+"  try {",
+"    if (body.action === 'ping') { sheet_(); return json_({ ok: true }); }",
+"    if (body.action === 'list') return json_({ ok: true, leads: list_() });",
+"    if (body.action === 'update') return json_(update_(body));",
+"    if (body.action === 'delete') return json_(remove_(body));",
+"    return json_({ ok: false, error: 'unknown action' });",
+"  } finally { lock.releaseLock(); }",
+"}",
+"",
+"function submit_(b) {",
+"  if (b._gotcha) return { ok: true };   // spam-bot trap",
+"  var cache = CacheService.getScriptCache();",
+"  var n = Number(cache.get('rate') || 0);",
+"  if (n >= 30) return { ok: false, error: 'busy' };   // at most 30 messages per 10 minutes",
+"  cache.put('rate', String(n + 1), 600);",
+"  var lead = { name: clean_(b.name, 100), phone: clean_(b.phone, 40), email: clean_(b.email, 150),",
+"    service: clean_(b.service, 100), message: clean_(b.message, 4000), page: clean_(b.page, 300) };",
+"  if (!lead.name || (!lead.phone && !lead.email)) return { ok: false, error: 'missing fields' };",
+"  var id = 'L' + Utilities.getUuid().replace(/-/g, '').slice(0, 10);",
+"  var now = new Date().toISOString();",
+"  var lock = LockService.getScriptLock(); lock.waitLock(15000);",
+"  try {",
+"    sheet_().appendRow([id, now, lead.name, lead.phone, lead.email, lead.service, lead.message, 'New', '', lead.page, now].map(safe_));",
+"  } finally { lock.releaseLock(); }",
+"  if (NOTIFY_EMAIL) {",
+"    try {",
+"      var opts = { to: NOTIFY_EMAIL,",
+"        subject: 'New website enquiry: ' + lead.name + (lead.service ? ' (' + lead.service + ')' : ''),",
+"        body: 'Name: ' + lead.name + '\\nPhone: ' + (lead.phone || '-') + '\\nEmail: ' + (lead.email || '-') +",
+"          '\\nService: ' + (lead.service || '-') + '\\n\\n' + lead.message + '\\n\\nManage it in your admin panel (Messages).' };",
+"      if (lead.email) opts.replyTo = lead.email;",
+"      MailApp.sendEmail(opts);",
+"    } catch (err) {}",
+"  }",
+"  return { ok: true, id: id };",
+"}",
+"",
+"function list_() {",
+"  var values = sheet_().getDataRange().getValues(), rows = [];",
+"  for (var i = 1; i < values.length; i++) {",
+"    var o = {};",
+"    for (var j = 0; j < HEADERS.length; j++) {",
+"      var v = values[i][j];",
+"      o[HEADERS[j]] = v instanceof Date ? v.toISOString() : String(v).replace(/^'/, '');",
+"    }",
+"    if (o.id) rows.push(o);",
+"  }",
+"  return rows.reverse();",
+"}",
+"",
+"function findRow_(id) {",
+"  var sh = sheet_(), last = sh.getLastRow();",
+"  if (last < 2) return -1;",
+"  var ids = sh.getRange(2, 1, last - 1, 1).getValues();",
+"  for (var i = 0; i < ids.length; i++) if (String(ids[i][0]) === String(id)) return i + 2;",
+"  return -1;",
+"}",
+"",
+"function update_(b) {",
+"  var r = findRow_(b.id); if (r < 0) return { ok: false, error: 'Message not found (it may have been deleted).' };",
+"  var sh = sheet_();",
+"  if (b.status != null) sh.getRange(r, 8).setValue(safe_(clean_(b.status, 30)));",
+"  if (b.notes != null) sh.getRange(r, 9).setValue(safe_(clean_(b.notes, 4000)));",
+"  sh.getRange(r, 11).setValue(new Date().toISOString());",
+"  return { ok: true };",
+"}",
+"",
+"function remove_(b) {",
+"  var r = findRow_(b.id); if (r < 0) return { ok: false, error: 'Message not found (it may have been deleted).' };",
+"  sheet_().deleteRow(r);",
+"  return { ok: true };",
+"}",
+"",
+"function sheet_() {",
+"  var ss = SpreadsheetApp.getActiveSpreadsheet(), sh = ss.getSheetByName(SHEET_NAME);",
+"  if (!sh) {",
+"    sh = ss.insertSheet(SHEET_NAME);",
+"    sh.getRange('A:K').setNumberFormat('@');   // keep phone numbers and dates as plain text",
+"    sh.appendRow(HEADERS); sh.setFrozenRows(1);",
+"    sh.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold');",
+"  }",
+"  return sh;",
+"}",
+"function clean_(v, max) { return String(v == null ? '' : v).trim().slice(0, max); }",
+"function safe_(v) { v = String(v); return /^[=+\\-@\\t\\r]/.test(v) ? \"'\" + v : v; }   // block spreadsheet formula injection",
+"function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }",
+""
+  ].join("\n");
+}
+
+async function copyText(text, fallbackEl){
+  try { await navigator.clipboard.writeText(text); return true; }
+  catch(e){ if (fallbackEl){ fallbackEl.select(); try { return document.execCommand("copy"); } catch(_){} } return false; }
+}
+
+function renderInboxSetup(root, embedded){
+  const cfg = inboxCfg();
+  const wrap = el("div", embedded ? "setup-embedded" : "panel");
+  if (!embedded) wrap.append(el("h3", "", "Connect your message inbox"), el("p", "sub", "Free, using a Google Sheet you own. Every message from your contact form is saved there, you get an email alert, and you can reply and track each lead here."));
+  wrap.append(el("div", "note", `<strong>One-time setup (about 5 minutes)</strong><ol>
+    <li>Click <strong>Copy script</strong> below.</li>
+    <li>Open <a href="https://sheets.new" target="_blank" rel="noopener">sheets.new</a> (signed in to your Google account) and name the sheet “Website Messages”.</li>
+    <li>In the sheet: <em>Extensions → Apps Script</em>. Delete the sample code, paste the script, and click <em>Save</em>.</li>
+    <li>Click <em>Deploy → New deployment</em> → gear icon → <em>Web app</em>. Set <em>Execute as: Me</em> and <em>Who has access: Anyone</em>, then click <em>Deploy</em>.</li>
+    <li>Click <em>Authorize access</em> and choose your account. Google warns that the app isn't verified because it's your own script: click <em>Advanced → Go to … (unsafe)</em> → <em>Allow</em>.</li>
+    <li>Copy the <strong>Web app URL</strong>, paste it below, and click <strong>Connect</strong>. Then <strong>publish your website</strong> so the form starts sending messages here.</li></ol>`));
+  const grid = el("div", "fields");
+  const ef = el("div", "field half", `<label for="inbNotify">Email alerts go to</label>`);
+  const notify = el("input"); notify.type = "email"; notify.id = "inbNotify"; notify.value = cfg.notify ?? (validEmail(data.contact.email) ? data.contact.email : ""); notify.placeholder = "you@gmail.com";
+  ef.append(notify, el("span", "hint", "Leave empty for no email alerts."));
+  const kf = el("div", "field half", `<label for="inbKey">Admin key</label>`);
+  const keyIn = el("input"); keyIn.type = "password"; keyIn.id = "inbKey"; keyIn.value = cfg.key || ""; keyIn.readOnly = true; keyIn.placeholder = "Created when you copy the script";
+  kf.append(keyIn, el("span", "hint", "A secret that lets only this admin panel read your messages. It's inside the script; you don't need to type it."));
+  grid.append(ef, kf); wrap.append(grid);
+
+  const ta = el("textarea", "script-box"); ta.readOnly = true; ta.setAttribute("aria-label", "Apps Script code");
+  const scriptDet = el("details", "script-det", "<summary>View script</summary>"); scriptDet.append(ta);
+  const ensureKey = () => { const c = inboxCfg(); if (!c.key){ c.key = randomKey(); LS.set(KEYS.inbox, c); keyIn.value = c.key; } c.notify = notify.value.trim(); LS.set(KEYS.inbox, c); return c; };
+  const refreshScript = () => { const c = inboxCfg(); ta.value = appsScript(c.key || "(click Copy script to create a key)", notify.value.trim()); };
+  notify.addEventListener("input", () => { const c = inboxCfg(); c.notify = notify.value.trim(); LS.set(KEYS.inbox, c); refreshScript(); });
+  refreshScript();
+
+  const row = el("div", "row");
+  const copy = el("button", "btn btn-primary", "Copy script"); copy.type = "button";
+  copy.addEventListener("click", async () => { ensureKey(); refreshScript(); scriptDet.open = true; toast(await copyText(ta.value, ta) ? "Script copied. Paste it into Apps Script." : "Couldn't copy automatically. Select the script below and copy it.", "ok", 4500); });
+  const openSheets = el("a", "btn", "Open Google Sheets"); openSheets.href = "https://sheets.new"; openSheets.target = "_blank"; openSheets.rel = "noopener";
+  row.append(copy, openSheets); wrap.append(row, scriptDet);
+
+  const uf = el("div", "field", `<label for="inbUrl">Web app URL</label>`); uf.style.marginTop = "16px";
+  const url = el("input"); url.type = "url"; url.id = "inbUrl"; url.placeholder = "https://script.google.com/macros/s/…/exec"; url.value = data.contact.sheetUrl || "";
+  uf.append(url); wrap.append(uf);
+  const row2 = el("div", "row");
+  const conn = el("button", "btn btn-primary", inboxReady() ? "Save & test" : "Connect"); conn.type = "button";
+  conn.addEventListener("click", async () => {
+    const u = url.value.trim();
+    if (!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u)) return toast("That doesn't look like a Web app URL. It should start with https://script.google.com/macros/s/ and end with /exec.", "err", 7000);
+    if (!inboxCfg().key) return toast("Click “Copy script” first and deploy it, so the admin key is inside your script.", "err", 6000);
+    conn.disabled = true; conn.textContent = "Testing…";
+    try {
+      await leadsApi("ping", {}, u);
+      const wasSet = data.contact.sheetUrl === u;
+      data.contact.sheetUrl = u; changed(false); leads = null;
+      toast(wasSet ? "Connection works." : "Inbox connected! Now publish your website so the form sends messages here.", "ok", 6000);
+      renderSidebar(); renderSection(false);
+    } catch(e){ toast(e.message, "err", 7000); }
+    finally { conn.disabled = false; conn.textContent = inboxReady() ? "Save & test" : "Connect"; }
+  });
+  row2.append(conn);
+  if (inboxReady()){
+    const disc = el("button", "btn btn-danger", "Disconnect"); disc.type = "button";
+    disc.addEventListener("click", () => { if (!confirm("Disconnect the inbox? Your messages stay in your Google Sheet. After publishing, the form goes back to Formspree / WhatsApp.")) return; data.contact.sheetUrl = ""; changed(false); leads = null; renderSidebar(); renderSection(false); toast("Inbox disconnected. Publish to apply it to your website."); });
+    const rk = el("button", "btn", "New admin key"); rk.type = "button";
+    rk.addEventListener("click", () => { if (!confirm("Create a new admin key? You'll need to copy the script again, paste it into Apps Script, and deploy a new version (Deploy → Manage deployments → Edit → New version).")) return; const c = inboxCfg(); c.key = randomKey(); LS.set(KEYS.inbox, c); keyIn.value = c.key; refreshScript(); toast("New key created. Copy the script and redeploy it."); });
+    row2.append(rk, disc);
+  }
+  wrap.append(row2);
+  wrap.append(el("p", "hint", "After you edit the script in Apps Script, deploy it again with Deploy → Manage deployments → Edit (pencil) → Version: New version. The URL stays the same."));
+  wrap.lastChild.style.marginTop = "10px";
+
+  /* Reply templates */
+  const tp = el("div", "", `<h4 style="font-size:.95rem;margin:22px 0 4px">Reply templates</h4><p class="hint" style="margin:0 0 12px">Used by the WhatsApp and Email reply buttons. {name} = first name, {fullname}, {service}.</p>`);
+  tp.style.cssText = "border-top:1px solid var(--border);margin-top:18px";
+  const tg = el("div", "fields");
+  const t1 = el("div", "field", `<label for="tplWa">WhatsApp / email message</label>`); const wa = el("textarea"); wa.id = "tplWa"; wa.rows = 3; wa.value = cfg.replyTpl || DEFAULT_REPLY; t1.append(wa);
+  const t2 = el("div", "field", `<label for="tplSub">Email subject</label>`); const sub = el("input"); sub.type = "text"; sub.id = "tplSub"; sub.value = cfg.subjectTpl || DEFAULT_SUBJECT; t2.append(sub);
+  const saveT = () => { const c = inboxCfg(); c.replyTpl = wa.value; c.subjectTpl = sub.value; LS.set(KEYS.inbox, c); };
+  wa.addEventListener("input", saveT); sub.addEventListener("input", saveT);
+  tg.append(t1, t2); tp.append(tg); wrap.append(tp);
+  root.append(wrap);
+}
+
+function renderInbox(root){
+  if (!inboxReady()){ renderInboxSetup(root, false); return; }
+  const stats = el("div", "stats"); stats.id = "inboxStats"; root.append(stats);
+  const bar = el("div", "panel inbox-bar");
+  bar.innerHTML = `<div class="inbox-tools">
+      <input type="search" id="leadSearch" placeholder="Search name, phone, email or message…" aria-label="Search messages">
+      <select id="leadService" aria-label="Filter by service"></select>
+      <button class="btn" id="leadRefresh" type="button">${svg("refresh")}<span>Refresh</span></button>
+      <button class="btn" id="leadCsv" type="button">${svg("upload")}<span>Export CSV</span></button>
+    </div><div class="chips" id="leadChips" role="group" aria-label="Filter by status"></div>`;
+  root.append(bar);
+  const list = el("div", "lead-list"); list.id = "leadList"; list.setAttribute("aria-live", "polite"); root.append(list);
+  const set = el("details", "panel inbox-settings"); set.append(el("summary", "", "<strong>Inbox settings</strong><span class=\"hint\"> · connection, email alerts, reply templates</span>"));
+  renderInboxSetup(set, true); root.append(set);
+
+  const search = $("#leadSearch"); search.value = leadFilter.q;
+  search.addEventListener("input", () => { leadFilter.q = search.value; renderInboxBody(); });
+  $("#leadService").addEventListener("change", e => { leadFilter.service = e.target.value; renderInboxBody(); });
+  $("#leadRefresh").addEventListener("click", () => loadLeads(false));
+  $("#leadCsv").addEventListener("click", exportLeads);
+  if (leads === null) loadLeads(false); else renderInboxBody();
+}
+
+function filteredLeads(){
+  const q = leadFilter.q.trim().toLowerCase();
+  return (leads || []).filter(l =>
+    (leadFilter.status === "All" || l.status === leadFilter.status) &&
+    (leadFilter.service === "All" || l.service === leadFilter.service) &&
+    (!q || [l.name, l.phone, l.email, l.message, l.service, l.notes].join(" ").toLowerCase().includes(q)));
+}
+
+function renderInboxBody(){
+  const list = $("#leadList"); if (!list) return;
+  const all = leads || [];
+  const week = Date.now() - 7 * 864e5;
+  $("#inboxStats").innerHTML = [[all.length, "Total messages"], [all.filter(l => l.status === "New").length, "New"], [all.filter(l => Date.parse(l.timestamp) > week).length, "Last 7 days"], [all.filter(l => l.status === "Won").length, "Won clients"]]
+    .map(([n, l]) => `<div class="stat"><strong>${n}</strong><span>${l}</span></div>`).join("");
+
+  const chips = $("#leadChips"); chips.innerHTML = "";
+  ["All", ...STATUSES].forEach(s => {
+    const n = s === "All" ? all.length : all.filter(l => l.status === s).length;
+    const b = el("button", "chip" + (leadFilter.status === s ? " on" : ""), `${esc(s)}<span>${n}</span>`); b.type = "button";
+    b.setAttribute("aria-pressed", leadFilter.status === s);
+    b.addEventListener("click", () => { leadFilter.status = s; renderInboxBody(); });
+    chips.append(b);
+  });
+
+  const sel = $("#leadService");
+  const services = [...new Set(all.map(l => l.service).filter(Boolean))].sort();
+  if (leadFilter.service !== "All" && !services.includes(leadFilter.service)) leadFilter.service = "All";
+  sel.innerHTML = `<option value="All">All services</option>` + services.map(s => `<option>${esc(s)}</option>`).join("");
+  sel.value = leadFilter.service;
+  $("#leadRefresh").disabled = leadsLoading;
+  $("#leadRefresh span").textContent = leadsLoading ? "Loading…" : "Refresh";
+
+  list.innerHTML = "";
+  if (leads === null){
+    list.append(el("div", "panel empty", leadsLoading ? "Loading your messages…" : esc(leadsError || "Couldn't load messages.")));
+    return;
+  }
+  const rows = filteredLeads();
+  if (!rows.length){
+    list.append(el("div", "panel empty", all.length ? "No messages match these filters." : `${svg("inbox", "empty-ic")}<strong>No messages yet</strong><span>When someone fills in your contact form, the message appears here and in your Google Sheet.</span>`));
+    return;
+  }
+  rows.forEach(l => list.append(leadCard(l)));
+}
+
+function leadCard(l){
+  const cfg = inboxCfg();
+  const det = el("details", "item lead" + (l.status === "New" ? " is-new" : ""));
+  det.open = openLead === l.id;
+  det.addEventListener("toggle", () => { if (det.open) openLead = l.id; else if (openLead === l.id) openLead = null; });
+  const when = Date.parse(l.timestamp);
+  const sum = el("summary");
+  sum.innerHTML = `<span class="lead-av" aria-hidden="true">${esc(initialsOf(l.name))}</span>
+    <span class="lead-main"><span class="top"><strong>${esc(l.name || "No name")}</strong>${l.service ? `<span class="badge">${esc(l.service)}</span>` : ""}</span><p>${esc(l.message || "(no message)")}</p></span>
+    <span class="lead-side"><span class="pill s-${esc(l.status)}">${esc(l.status || "New")}</span><span>${isNaN(when) ? "" : timeAgo(when)}</span></span>`;
+  det.append(sum);
+
+  const body = el("div", "body");
+  const phoneDigits = waDigits(l.phone), email = validEmail(l.email) ? l.email : "";
+  body.innerHTML = `<div class="lead-info">
+      <div><small>Phone / WhatsApp</small>${l.phone ? (phoneDigits ? `<a href="tel:+${phoneDigits}">${esc(l.phone)}</a>` : esc(l.phone)) : "—"}</div>
+      <div><small>Email</small>${email ? `<a href="mailto:${esc(email)}">${esc(email)}</a>` : esc(l.email || "—")}</div>
+      <div><small>Received</small>${isNaN(when) ? esc(l.timestamp) : esc(new Date(when).toLocaleString())}</div>
+    </div>
+    <div class="lead-msg"></div>`;
+  body.querySelector(".lead-msg").textContent = l.message || "(no message)";
+
+  const acts = el("div", "lead-actions");
+  const msg = fillTpl(cfg.replyTpl || DEFAULT_REPLY, l);
+  if (phoneDigits){
+    const a = el("a", "btn btn-wa", `${SOCIAL_SVG.whatsapp}<span>Reply on WhatsApp</span>`); a.href = `https://wa.me/${phoneDigits}?text=${encodeURIComponent(msg)}`; a.target = "_blank"; a.rel = "noopener"; acts.append(a);
+    const c = el("a", "btn", `${svg("phone")}<span>Call</span>`); c.href = `tel:+${phoneDigits}`; acts.append(c);
+  }
+  if (email){
+    const m = el("a", "btn", `${svg("mail")}<span>Reply by email</span>`);
+    m.href = `mailto:${email}?subject=${encodeURIComponent(fillTpl(cfg.subjectTpl || DEFAULT_SUBJECT, l))}&body=${encodeURIComponent(msg)}`; acts.append(m);
+  }
+  const cp = el("button", "btn", "Copy details"); cp.type = "button";
+  cp.addEventListener("click", async () => { const ok = await copyText(`Name: ${l.name}\nPhone: ${l.phone || "-"}\nEmail: ${l.email || "-"}\nService: ${l.service || "-"}\nReceived: ${isNaN(when) ? l.timestamp : new Date(when).toLocaleString()}\n\n${l.message}`); toast(ok ? "Copied." : "Couldn't copy.", ok ? "ok" : "err"); });
+  acts.append(cp); body.append(acts);
+
+  const man = el("div", "lead-manage");
+  const sf = el("div", "field", `<label for="st-${esc(l.id)}">Status</label>`);
+  const st = el("select"); st.id = "st-" + l.id;
+  STATUSES.forEach(s => { const o = el("option"); o.value = o.textContent = s; st.append(o); });
+  if (!STATUSES.includes(l.status)){ const o = el("option"); o.value = o.textContent = l.status || "New"; st.prepend(o); }
+  st.value = l.status || "New";
+  st.addEventListener("change", async () => {
+    const prev = l.status; l.status = st.value; st.disabled = true;
+    try { await leadsApi("update", { id: l.id, status: l.status }); toast(`Marked as ${l.status}.`); renderSidebar(); renderInboxBody(); }
+    catch(e){ l.status = prev; st.value = prev; toast(e.message, "err", 6000); }
+    finally { st.disabled = false; }
+  });
+  sf.append(st);
+  const nf = el("div", "field", `<label for="nt-${esc(l.id)}">Private notes</label>`);
+  const nt = el("textarea"); nt.id = "nt-" + l.id; nt.rows = 2; nt.value = l.notes || ""; nt.placeholder = "e.g. Called on Monday, sending proposal Friday";
+  nf.append(nt);
+  man.append(sf, nf); body.append(man);
+
+  const row = el("div", "row"); row.style.justifyContent = "space-between";
+  const save = el("button", "btn btn-primary btn-sm", "Save notes"); save.type = "button";
+  save.addEventListener("click", async () => {
+    save.disabled = true;
+    try { await leadsApi("update", { id: l.id, notes: nt.value }); l.notes = nt.value; toast("Notes saved."); }
+    catch(e){ toast(e.message, "err", 6000); }
+    finally { save.disabled = false; }
+  });
+  const del = el("button", "btn btn-danger btn-sm", "Delete message"); del.type = "button";
+  del.addEventListener("click", async () => {
+    if (!confirm(`Delete the message from ${l.name}? This also removes it from your Google Sheet.`)) return;
+    del.disabled = true;
+    try { await leadsApi("delete", { id: l.id }); leads = leads.filter(x => x.id !== l.id); toast("Message deleted."); renderSidebar(); renderInboxBody(); }
+    catch(e){ toast(e.message, "err", 6000); del.disabled = false; }
+  });
+  row.append(save, del); body.append(row);
+  det.append(body);
+  return det;
+}
+
+function exportLeads(){
+  const rows = filteredLeads();
+  if (!rows.length) return toast("No messages to export.", "err");
+  const cols = ["timestamp", "name", "phone", "email", "service", "message", "status", "notes"];
+  const cell = v => { let s = String(v ?? ""); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return `"${s.replace(/"/g, '""')}"`; };
+  const csv = "﻿" + [cols.join(","), ...rows.map(r => cols.map(c => cell(r[c])).join(","))].join("\r\n");
+  download(`website-messages-${new Date().toISOString().slice(0, 10)}.csv`, csv, "text/csv");
+}
+
+/* ======================================================================
    LIVE PREVIEW
    ====================================================================== */
 let pvTimer, pvPending = null;
@@ -1436,6 +1925,7 @@ async function start(){
   renderSidebar(); renderSection(false); updateStatus();
   setDevice(LS.get(KEYS.pv, "phone"));
   renderPreview();
+  if (inboxReady()) loadLeads(true);
 
   $("#pvPhone").addEventListener("click", () => setDevice("phone"));
   $("#pvDesk").addEventListener("click", () => setDevice("desktop"));
